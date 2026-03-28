@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+}
+
+.nav {
+    width: 100%;
+    height: auto;
+    background: midnightblue;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.nav span {
+    color: #c47b2a;
+}
+
+.nav h1 {
+    color: aliceblue;
+}
+
+.nav a {
+    justify-content: space-between;
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.nav a:hover {
+    color: aqua;
+}
+
+.top {
+    text-align: center;
+}
+
+.top h1 {
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.filter label {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.products {
+    width: 100%;
+    height: auto;
+    text-align: center;
+    background-color: #f5f5f5;
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding-top: 30px;
+}
+
+.card {
+    background-color: white;
+    width: 100%;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    text-align: center;
+    height: auto;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h2 {
+    text-align: center;
+}
+
+.card p {
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.card button {
+    margin: 5px;
+    padding: 10px 15px;
+    background: linear-gradient(to right, #c47b2a, #f5b971);
+    border: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 5px;
+    white-space: nowrap;
+
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card button:hover {
+    background: white;
+    color: black;
+    animation-delay: 0.2s;
+    box-shadow: 0 0 15px #f5b971,
+        0 0 30px #c47b2a;
+}
+
+.card a {
+    padding: 10px 15px;
+    background: linear-gradient(to right, #c47b2a, #f5b971);
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    animation-delay: 0.2s;
+    white-space: nowrap;
+
+}
+
+.card a:hover {
+    background: white;
+    color: black;
+    animation-delay: 0.2s;
+    box-shadow: 0 0 15px #f5b971,
+        0 0 30px #c47b2a;
+}
+
+footer {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+}
+
+footer h2,
+p {
+    padding-bottom: 10px;
+    padding-top: 10px;
+}

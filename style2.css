@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+}
+
+.nav {
+    width: 100%;
+    height: auto;
+    background: midnightblue;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.nav h1 {
+    color: aliceblue;
+}
+
+.nav a {
+    justify-content: space-between;
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: bold;
+    margin: 0 10px;
+}
+.nav span {
+    color: #c47b2a;
+}
+.nav a:hover {
+    color: aqua;
+}
+
+.details {
+    display: flex;
+
+}
+
+.card {
+    background-color: white;
+    width: 100%;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    text-align: center;
+    display: flex;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 50%;
+    height: auto;
+    padding-top: 10px;
+    display: flex;
+}
+
+.card h2 {
+    padding-top: 30px;
+}
+.card p {
+    padding-bottom: 50px;
+}
+.card a {
+    padding: 12px 15px;
+    background: linear-gradient(to right, #c47b2a, #f5b971);
+    text-decoration: none;
+    color: black;
+}
+.end {
+    width: 100%;
+    height: auto;
+    color: white;
+    padding: 0 10px;
+    text-align: center;
+    background-color: midnightblue;
+}
+.end h2 {
+    font-weight: bold;
+    padding-bottom: 10px;
+    color: white;
+}
+
+.message {
+    padding-top: 10px;
+}
+
+.message p {
+    color: white;
+}
+@media(max-width : 768px){
+    .nav h1{
+        margin-bottom: 10px;
+    }
+    .nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+    .details{
+        flex-direction: column;
+        padding: 10px;
+    }
+.card{
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+.card img {
+    width: 100%;
+}
+.caed h2 {
+    padding-bottom: 20px;
+}
+.card p {
+    padding-bottom: 20px;
+}
+}
